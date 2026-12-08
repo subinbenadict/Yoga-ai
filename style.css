@@ -1,0 +1,16 @@
+body{font-family:system-ui,sans-serif;background:#f4f7f5;color:#222;padding:16px;max-width:1000px;margin:auto}
+.bar{display:flex;gap:8px;flex-wrap:wrap}
+select,button{padding:8px 12px;font-size:15px;border-radius:8px;border:1px solid #9bb;background:#fff}
+button{background:#2e7d5b;color:#fff;border:0;cursor:pointer}
+button:disabled{opacity:.6}
+.main{display:flex;gap:16px;flex-wrap:wrap}
+.stage{position:relative;width:640px;max-width:100%;background:#000;border-radius:12px;overflow:hidden;min-height:240px}
+.stage video,.stage canvas{width:100%;display:block;transform:scaleX(-1)}
+.stage canvas{position:absolute;inset:0;height:100%}
+.side{flex:1;min-width:240px}
+#acc{font-size:48px;font-weight:700}
+#fb{padding:12px;border-radius:10px;background:#fff;border-left:6px solid #c33;font-size:18px}
+#fb.ok{border-color:#2e7d5b}
+.note{font-size:12px;color:#666}
+#q{flex:1;min-width:200px;padding:8px;border-radius:8px;border:1px solid #9bb;font-size:15px}
+#ans{white-space:pre-wrap;background:#fff;border-radius:10px;padding:12px;margin-top:8px;min-height:24px}

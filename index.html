@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Yoga Teacher</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>🧘 AI Yoga Teacher</h1>
+<div class="bar">
+  <select id="pose"></select>
+  <select id="lang"></select>
+  <button id="start">Start camera</button>
+  <button id="save">Save result</button>
+</div>
+<p id="desc"></p>
+<div class="main">
+  <div class="stage">
+    <video id="video" playsinline muted></video>
+    <canvas id="canvas"></canvas>
+  </div>
+  <div class="side">
+    <div id="acc">0%</div>
+    <div id="fb">Press Start and stand so your full body is visible.</div>
+    <h3>Progress</h3>
+    <div id="prog"></div>
+  </div>
+</div>
+<h3>Ask the yoga assistant</h3>
+<div class="bar"><button id="mic">🎤 Ask by voice</button>
+<input id="q" placeholder="Type a question, e.g. How do I do Tree Pose?"><button id="askBtn">Ask</button></div>
+<div id="ans"></div>
+<p class="note">Your video stays in your browser and is never uploaded. Feedback is based on visible body landmarks and is not medical advice. Stop if you feel pain.</p>
+<script type="module" src="app.js"></script>
+</body></html>
